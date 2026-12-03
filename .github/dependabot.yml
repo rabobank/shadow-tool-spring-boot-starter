@@ -25,10 +25,10 @@ updates:
     ignore:
       - dependency-name: "org.springframework.boot:spring-boot*"
         versions:
-          - ">=4.2.0"
+          - ">=4.3.0"
       - dependency-name: "org.springframework.cloud:*"
         versions:
-          - ">=2025.2.0"
+          - ">=2027.0.0"
       - dependency-name: "io.github.rabobank:shadow-tool"
         versions:
           - ">=1.12.0"
