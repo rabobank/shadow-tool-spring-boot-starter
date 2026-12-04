@@ -9,6 +9,10 @@ For use with Spring Boot applications. See [Shadow Tool](https://github.com/rabo
 
 ## Installation
 
+Requires Java 21 or newer. This starter uses Shadow Tool 2.0.0, which
+requires Java 21. Applications remaining on Java 17 must use a starter release
+that depends on Shadow Tool 1.x.
+
 ### Maven
 
 ```xml
